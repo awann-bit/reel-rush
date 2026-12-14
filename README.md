@@ -1,8 +1,8 @@
 # Reel Rush
 
 [![make.fun · best-fishing-game-20261213-1200](https://make.fun/badge/best-fishing-game-20261213-1200.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200?utm_source=github&utm_medium=readme&utm_campaign=best-fishing-game-20261213-1200)
-[![rank](https://make.fun/badge/best-fishing-game-20261213-1200/rank.svg?repo=awann-bit/reel-rush)](https://make.fun/bounty/best-fishing-game-20261213-1200?utm_source=github&utm_medium=readme&utm_campaign=best-fishing-game-20261213-1200)
-[![reward](https://make.fun/badge/best-fishing-game-20261213-1200/reward.svg?repo=awann-bit/reel-rush)](https://make.fun/bounty/best-fishing-game-20261213-1200?utm_source=github&utm_medium=readme&utm_campaign=best-fishing-game-20261213-1200)
+[![rank](https://make.fun/badge/best-fishing-game-20261213-1200/awann-bit/reel-rush/rank.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200?utm_source=github&utm_medium=readme&utm_campaign=best-fishing-game-20261213-1200)
+[![reward](https://make.fun/badge/best-fishing-game-20261213-1200/awann-bit/reel-rush/reward.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200?utm_source=github&utm_medium=readme&utm_campaign=best-fishing-game-20261213-1200)
 
 A sunset-lake fishing game in one self-contained HTML file. Cast from your
 little boat, wait for the bite, then win the reel-in fight by keeping the
